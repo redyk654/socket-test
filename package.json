@@ -32,7 +32,7 @@
     "socket.io-client": "^4.2.0"
   },
   "devDependencies": {
-    "@babel/core": "^7.9.0"
+    "@babel/core": "^7.29.6"
   },
   "private": true
 }
